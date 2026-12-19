@@ -29,6 +29,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - https://github.com/buttercannfly/awesome-ai-agents — Autonomous Agents, Browser Agents & Multi-Agent Frameworks
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
+- https://github.com/buttercannfly/awesome-games — Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games
 
 ## Current Entries (4)
 - [AIPex](https://github.com/AIPexStudio/AIPex) (browser-computer-use): Privacy-first AI browser automation assistant with no migration required, designed as an open alternative to browser operators.

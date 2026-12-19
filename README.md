@@ -158,6 +158,7 @@ Every repository below shares the **exact same JSON schema, Star gate, and ~15s 
 | [awesome-ai-agents](https://github.com/buttercannfly/awesome-ai-agents) (this repo) | Autonomous Agents, Browser Agents &amp; Multi-Agent Frameworks | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json` |
 | [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json` |
 | [awesome-ai-devtools](https://github.com/buttercannfly/awesome-ai-devtools) | CLI Coding Agents, Cross-IDE Skills, SDKs &amp; Local Infra | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json` |
+| [awesome-games](https://github.com/buttercannfly/awesome-games) | Browser/HTML5 Games, AI/Vibe-Coded Games, Indie &amp; Open-Source Games | `https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json` |
 
 ---
 

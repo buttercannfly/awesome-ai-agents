@@ -153,3 +153,4 @@ Every sibling repository uses the exact same protocol, JSON fields, Star gate, a
 | `buttercannfly/awesome-ai-agents` | Autonomous Agents, Browser Agents & Multi-Agent Frameworks | https://github.com/buttercannfly/awesome-ai-agents |
 | `buttercannfly/awesome-ai-tools` | AI SaaS, Indie Apps, Media, Automation & Growth Tools | https://github.com/buttercannfly/awesome-ai-tools |
 | `buttercannfly/awesome-ai-devtools` | CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra | https://github.com/buttercannfly/awesome-ai-devtools |
+| `buttercannfly/awesome-games` | Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games | https://github.com/buttercannfly/awesome-games |

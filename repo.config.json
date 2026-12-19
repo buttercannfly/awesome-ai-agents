@@ -99,6 +99,12 @@
       "repo": "awesome-ai-devtools",
       "title": "Awesome AI DevTools",
       "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-games",
+      "title": "Awesome Games",
+      "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games"
     }
   ]
 }
