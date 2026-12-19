@@ -86,6 +86,36 @@
       "url": "https://github.com/buttercannfly/awesome-games",
       "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games",
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-seo-tools",
+      "url": "https://github.com/buttercannfly/awesome-seo-tools",
+      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-skills",
+      "url": "https://github.com/buttercannfly/awesome-ai-skills",
+      "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-vibe-coding",
+      "url": "https://github.com/buttercannfly/awesome-vibe-coding",
+      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-saas-directories",
+      "url": "https://github.com/buttercannfly/awesome-saas-directories",
+      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-chrome-extensions",
+      "url": "https://github.com/buttercannfly/awesome-chrome-extensions",
+      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json"
     }
   ],
   "entry_count": 4,

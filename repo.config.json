@@ -105,6 +105,36 @@
       "repo": "awesome-games",
       "title": "Awesome Games",
       "short_focus": "Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-seo-tools",
+      "title": "Awesome SEO Tools",
+      "short_focus": "Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-skills",
+      "title": "Awesome AI Skills",
+      "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-vibe-coding",
+      "title": "Awesome Vibe Coding",
+      "short_focus": "AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-saas-directories",
+      "title": "Awesome SaaS Directories",
+      "short_focus": "SaaS Launch Platforms, AI Directories & Indie Distribution Sites"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-chrome-extensions",
+      "title": "Awesome Chrome Extensions",
+      "short_focus": "AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions"
     }
   ]
 }

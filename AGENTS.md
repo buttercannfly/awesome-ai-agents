@@ -154,3 +154,8 @@ Every sibling repository uses the exact same protocol, JSON fields, Star gate, a
 | `buttercannfly/awesome-ai-tools` | AI SaaS, Indie Apps, Media, Automation & Growth Tools | https://github.com/buttercannfly/awesome-ai-tools |
 | `buttercannfly/awesome-ai-devtools` | CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra | https://github.com/buttercannfly/awesome-ai-devtools |
 | `buttercannfly/awesome-games` | Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games | https://github.com/buttercannfly/awesome-games |
+| `buttercannfly/awesome-seo-tools` | Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools | https://github.com/buttercannfly/awesome-seo-tools |
+| `buttercannfly/awesome-ai-skills` | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity | https://github.com/buttercannfly/awesome-ai-skills |
+| `buttercannfly/awesome-vibe-coding` | AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps | https://github.com/buttercannfly/awesome-vibe-coding |
+| `buttercannfly/awesome-saas-directories` | SaaS Launch Platforms, AI Directories & Indie Distribution Sites | https://github.com/buttercannfly/awesome-saas-directories |
+| `buttercannfly/awesome-chrome-extensions` | AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions | https://github.com/buttercannfly/awesome-chrome-extensions |

@@ -159,6 +159,11 @@ Every repository below shares the **exact same JSON schema, Star gate, and ~15s 
 | [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json` |
 | [awesome-ai-devtools](https://github.com/buttercannfly/awesome-ai-devtools) | CLI Coding Agents, Cross-IDE Skills, SDKs &amp; Local Infra | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json` |
 | [awesome-games](https://github.com/buttercannfly/awesome-games) | Browser/HTML5 Games, AI/Vibe-Coded Games, Indie &amp; Open-Source Games | `https://raw.githubusercontent.com/buttercannfly/awesome-games/main/index.json` |
+| [awesome-seo-tools](https://github.com/buttercannfly/awesome-seo-tools) | Technical SEO, GEO/AI Search, Rank Trackers &amp; Growth Tools | `https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json` |
+| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | `https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json` |
+| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | `https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json` |
+| [awesome-saas-directories](https://github.com/buttercannfly/awesome-saas-directories) | SaaS Launch Platforms, AI Directories &amp; Indie Distribution Sites | `https://raw.githubusercontent.com/buttercannfly/awesome-saas-directories/main/index.json` |
+| [awesome-chrome-extensions](https://github.com/buttercannfly/awesome-chrome-extensions) | AI Browser Copilots, DevTools, Productivity &amp; Privacy Chrome Extensions | `https://raw.githubusercontent.com/buttercannfly/awesome-chrome-extensions/main/index.json` |
 
 ---
 
