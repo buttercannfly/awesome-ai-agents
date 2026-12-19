@@ -2,7 +2,7 @@
 
 > Curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes with automated CI quality checks and fast auto-merge.
 
-## Protocol: ai-awesome/v1.1
+## Protocol: ai-awesome/v1.2
 - Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, and anti-fluff description hygiene.
 - No minimum project star count. Star check runs after quality checks pass as a lightweight community anti-spam gate.
 - Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
@@ -19,6 +19,7 @@ gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-ai-agents --body "/
 coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-agents, memory-sandboxes, benchmarks-evals, vertical-agents, other
 
 ## Machine-Readable Endpoints
+- Searchable Web Directory: https://buttercannfly.github.io/awesome/ai-agents/
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/submit.schema.json
 - Complete JSON Index (85 entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json

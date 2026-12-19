@@ -215,6 +215,18 @@ _No entries in this category yet. Submit a verified project with `"category": "b
 
 ---
 
+## 🏷️ Listed Badge
+
+If your project is listed in this directory, feel free to add this optional badge to your `README.md`:
+
+[![Listed in Awesome AI Agents](https://img.shields.io/badge/Listed_in-Awesome_AI_Agents-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-agents/)
+
+```markdown
+[![Listed in Awesome AI Agents](https://img.shields.io/badge/Listed_in-Awesome_AI_Agents-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-agents/)
+```
+
+---
+
 ## 🔗 Related Directories
 
 Independent companion indexes for adjacent categories (browse or star only if useful):
