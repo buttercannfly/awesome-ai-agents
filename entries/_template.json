@@ -1,0 +1,15 @@
+{
+  "name": "Example AI Agent",
+  "url": "https://github.com/example/example-ai-agent",
+  "description": "Autonomous agent framework or browser/coding agent that completes multi-step tasks.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "agents",
+    "autonomous",
+    "python"
+  ],
+  "github": "https://github.com/example/example-ai-agent",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "codex"
+}

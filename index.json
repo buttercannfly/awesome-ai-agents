@@ -1,0 +1,161 @@
+{
+  "protocol": "ai-awesome/v1",
+  "repo": "buttercannfly/awesome-ai-agents",
+  "title": "Awesome AI Agents",
+  "tagline": "AI-First Awesome AI Agents — Autonomous Agents, Browser Agents, Multi-Agent Frameworks & Harnesses. Star & submit via Issue or JSON PR for guaranteed instant auto-merge.",
+  "admission_policy": {
+    "star_required": true,
+    "auto_merge": true,
+    "human_queue": false,
+    "recheck_command": "/recheck"
+  },
+  "submission": {
+    "issue_url": "https://github.com/buttercannfly/awesome-ai-agents/issues/new?template=submit.yml",
+    "api_issue_endpoint": "https://api.github.com/repos/buttercannfly/awesome-ai-agents/issues",
+    "pr_entry_pattern": "entries/<slug>.json",
+    "schema_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/submit.schema.json",
+    "agents_guide_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/AGENTS.md"
+  },
+  "categories": [
+    {
+      "id": "coding-agents",
+      "title": "Coding & Software Engineering Agents"
+    },
+    {
+      "id": "browser-computer-use",
+      "title": "Browser & Computer-Use Agents"
+    },
+    {
+      "id": "multi-agent-frameworks",
+      "title": "Multi-Agent Frameworks & Orchestration"
+    },
+    {
+      "id": "personal-assistant-agents",
+      "title": "Personal Assistants & Local Agents"
+    },
+    {
+      "id": "memory-sandboxes",
+      "title": "Agent Memory, Sandboxes & Runtimes"
+    },
+    {
+      "id": "benchmarks-evals",
+      "title": "Benchmarks, Evals & Observability"
+    },
+    {
+      "id": "vertical-agents",
+      "title": "Vertical & Domain Agents"
+    },
+    {
+      "id": "other",
+      "title": "Other AI Agents"
+    }
+  ],
+  "siblings": [
+    {
+      "repo": "buttercannfly/awesome-mcp-servers",
+      "url": "https://github.com/buttercannfly/awesome-mcp-servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-claude-code",
+      "url": "https://github.com/buttercannfly/awesome-claude-code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-agents",
+      "url": "https://github.com/buttercannfly/awesome-ai-agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-tools",
+      "url": "https://github.com/buttercannfly/awesome-ai-tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json"
+    },
+    {
+      "repo": "buttercannfly/awesome-ai-devtools",
+      "url": "https://github.com/buttercannfly/awesome-ai-devtools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
+      "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
+    }
+  ],
+  "entry_count": 4,
+  "updated_at": "2026-12-19",
+  "entries": [
+    {
+      "slug": "aipex",
+      "name": "AIPex",
+      "url": "https://github.com/AIPexStudio/AIPex",
+      "description": "Privacy-first AI browser automation assistant with no migration required, designed as an open alternative to browser operators.",
+      "category": "browser-computer-use",
+      "tags": [
+        "browser-agent",
+        "extension",
+        "privacy"
+      ],
+      "github": "https://github.com/AIPexStudio/AIPex",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "browser-use",
+      "name": "browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Open-source framework that makes websites accessible to AI agents for reliable automated browser control.",
+      "category": "browser-computer-use",
+      "tags": [
+        "browser-agent",
+        "python",
+        "automation"
+      ],
+      "github": "https://github.com/browser-use/browser-use",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "langgraph",
+      "name": "LangGraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "description": "Low-level orchestration framework for building resilient, stateful, multi-actor language agents with streaming and persistence.",
+      "category": "multi-agent-frameworks",
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "python"
+      ],
+      "github": "https://github.com/langchain-ai/langgraph",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    },
+    {
+      "slug": "openhands",
+      "name": "OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "description": "Open-source platform for AI software development agents capable of writing code, running commands, and browsing the web.",
+      "category": "coding-agents",
+      "tags": [
+        "coding-agent",
+        "sandbox",
+        "open-source"
+      ],
+      "github": "https://github.com/OpenHands/OpenHands",
+      "license": "MIT",
+      "submitted_by": "buttercannfly",
+      "submitted_by_ai": true,
+      "agent": "seed",
+      "added_at": "2026-12-19"
+    }
+  ]
+}

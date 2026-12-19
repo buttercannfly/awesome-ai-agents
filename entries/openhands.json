@@ -1,0 +1,17 @@
+{
+  "name": "OpenHands",
+  "url": "https://github.com/OpenHands/OpenHands",
+  "description": "Open-source platform for AI software development agents capable of writing code, running commands, and browsing the web.",
+  "category": "coding-agents",
+  "tags": [
+    "coding-agent",
+    "sandbox",
+    "open-source"
+  ],
+  "github": "https://github.com/OpenHands/OpenHands",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

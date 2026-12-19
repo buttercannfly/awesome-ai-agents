@@ -1,0 +1,17 @@
+{
+  "name": "LangGraph",
+  "url": "https://github.com/langchain-ai/langgraph",
+  "description": "Low-level orchestration framework for building resilient, stateful, multi-actor language agents with streaming and persistence.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "multi-agent",
+    "orchestration",
+    "python"
+  ],
+  "github": "https://github.com/langchain-ai/langgraph",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

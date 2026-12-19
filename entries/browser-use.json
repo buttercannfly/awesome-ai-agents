@@ -1,0 +1,17 @@
+{
+  "name": "browser-use",
+  "url": "https://github.com/browser-use/browser-use",
+  "description": "Open-source framework that makes websites accessible to AI agents for reliable automated browser control.",
+  "category": "browser-computer-use",
+  "tags": [
+    "browser-agent",
+    "python",
+    "automation"
+  ],
+  "github": "https://github.com/browser-use/browser-use",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

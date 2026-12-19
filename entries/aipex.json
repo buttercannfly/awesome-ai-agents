@@ -1,0 +1,17 @@
+{
+  "name": "AIPex",
+  "url": "https://github.com/AIPexStudio/AIPex",
+  "description": "Privacy-first AI browser automation assistant with no migration required, designed as an open alternative to browser operators.",
+  "category": "browser-computer-use",
+  "tags": [
+    "browser-agent",
+    "extension",
+    "privacy"
+  ],
+  "github": "https://github.com/AIPexStudio/AIPex",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}
