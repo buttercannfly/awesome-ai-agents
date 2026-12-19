@@ -1,0 +1,21 @@
+{
+  "name": "Guizang Ppt Skill",
+  "url": "https://github.com/op7418/guizang-ppt-skill",
+  "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "html-deck"
+  ],
+  "github": "https://github.com/op7418/guizang-ppt-skill",
+  "license": "AGPL-3.0",
+  "stars": 31502,
+  "language": "HTML",
+  "pushed_at": "2026-10-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

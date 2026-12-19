@@ -1,0 +1,21 @@
+{
+  "name": "Learn Harness Engineering",
+  "url": "https://github.com/walkinglabs/learn-harness-engineering",
+  "description": "Harness engineering beginner tutorial, from 0 to 1",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "agent",
+    "agentic",
+    "agentic-ai",
+    "ai"
+  ],
+  "github": "https://github.com/walkinglabs/learn-harness-engineering",
+  "license": "MIT",
+  "stars": 27321,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

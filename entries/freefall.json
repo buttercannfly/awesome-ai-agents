@@ -1,0 +1,21 @@
+{
+  "name": "freefall",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "category": "browser-computer-use",
+  "tags": [
+    "ai-agent",
+    "claude",
+    "computer-use",
+    "desktop-agent"
+  ],
+  "github": "https://github.com/walidboulanouar/freefall",
+  "license": "MIT",
+  "stars": 31968,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Codewhale",
+  "url": "https://github.com/codewhale-hq/Codewhale",
+  "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
+  "category": "browser-computer-use",
+  "tags": [
+    "agent-client-protocol",
+    "agent-orchestration",
+    "ai-agent",
+    "ai-coding"
+  ],
+  "github": "https://github.com/codewhale-hq/Codewhale",
+  "license": "MIT",
+  "stars": 41281,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

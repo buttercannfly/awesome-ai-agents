@@ -1,0 +1,21 @@
+{
+  "name": "Ego Lite",
+  "url": "https://github.com/citrolabs/ego-lite",
+  "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+  "category": "browser-computer-use",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "automation",
+    "browser"
+  ],
+  "github": "https://github.com/citrolabs/ego-lite",
+  "license": "MIT",
+  "stars": 28638,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

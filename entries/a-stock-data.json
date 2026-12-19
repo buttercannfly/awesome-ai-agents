@@ -1,0 +1,21 @@
+{
+  "name": "A Stock Data",
+  "url": "https://github.com/simonlin1212/a-stock-data",
+  "description": "A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro,...",
+  "category": "coding-agents",
+  "tags": [
+    "a-share",
+    "ai-agent",
+    "ai-skill",
+    "china-stocks"
+  ],
+  "github": "https://github.com/simonlin1212/a-stock-data",
+  "license": "Apache-2.0",
+  "stars": 12604,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

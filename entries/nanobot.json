@@ -1,0 +1,21 @@
+{
+  "name": "nanobot",
+  "url": "https://github.com/HKUDS/nanobot",
+  "description": "Your lightweight open-source personal agent.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "agent-framework",
+    "ai-agent",
+    "ai-agents",
+    "chatbot"
+  ],
+  "github": "https://github.com/HKUDS/nanobot",
+  "license": "MIT",
+  "stars": 50863,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "jcode",
+  "url": "https://github.com/1jehuang/jcode",
+  "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+  "category": "coding-agents",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-coding-agent",
+    "claude"
+  ],
+  "github": "https://github.com/1jehuang/jcode",
+  "license": "MIT",
+  "stars": 22689,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "distilly",
+  "url": "https://github.com/titanwings/distilly",
+  "description": "Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.",
+  "category": "coding-agents",
+  "tags": [
+    "agent-skills",
+    "agentic-ai",
+    "ai-agent",
+    "ai-agents"
+  ],
+  "github": "https://github.com/titanwings/distilly",
+  "license": "MIT",
+  "stars": 27240,
+  "language": "Python",
+  "pushed_at": "2026-10-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

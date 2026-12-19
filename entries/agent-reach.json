@@ -1,0 +1,21 @@
+{
+  "name": "Agent Reach",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+  "category": "coding-agents",
+  "tags": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation"
+  ],
+  "github": "https://github.com/Panniantong/Agent-Reach",
+  "license": "MIT",
+  "stars": 122052,
+  "language": "Python",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

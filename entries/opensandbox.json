@@ -1,0 +1,21 @@
+{
+  "name": "OpenSandbox",
+  "url": "https://github.com/opensandbox-group/OpenSandbox",
+  "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "aaif",
+    "ai",
+    "ai-agent",
+    "ai-infra"
+  ],
+  "github": "https://github.com/opensandbox-group/OpenSandbox",
+  "license": "Apache-2.0",
+  "stars": 18526,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Vibe Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech"
+  ],
+  "github": "https://github.com/HKUDS/Vibe-Trading",
+  "license": "MIT",
+  "stars": 40282,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

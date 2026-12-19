@@ -1,0 +1,21 @@
+{
+  "name": "Ppt Master",
+  "url": "https://github.com/hugohe3/ppt-master",
+  "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own...",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "aippt",
+    "office",
+    "powerpoint"
+  ],
+  "github": "https://github.com/hugohe3/ppt-master",
+  "license": "MIT",
+  "stars": 85578,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

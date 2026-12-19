@@ -1,0 +1,21 @@
+{
+  "name": "sellbird",
+  "url": "https://github.com/ethanplusai/sellbird",
+  "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "autonomous-agent",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/ethanplusai/sellbird",
+  "license": "AGPL-3.0",
+  "stars": 11855,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

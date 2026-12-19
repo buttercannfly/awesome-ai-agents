@@ -1,0 +1,21 @@
+{
+  "name": "Guizang Social Card Skill",
+  "url": "https://github.com/op7418/guizang-social-card-skill",
+  "description": "Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对",
+  "category": "browser-computer-use",
+  "tags": [
+    "agent-skill",
+    "ai-agent",
+    "anthropic",
+    "claude-code"
+  ],
+  "github": "https://github.com/op7418/guizang-social-card-skill",
+  "license": "AGPL-3.0",
+  "stars": 8566,
+  "language": "HTML",
+  "pushed_at": "2026-10-30",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

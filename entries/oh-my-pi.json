@@ -1,0 +1,21 @@
+{
+  "name": "Oh My Pi",
+  "url": "https://github.com/can1357/oh-my-pi",
+  "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "ai-coding-agent",
+    "anthropic",
+    "bun"
+  ],
+  "github": "https://github.com/can1357/oh-my-pi",
+  "license": "MIT",
+  "stars": 41438,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

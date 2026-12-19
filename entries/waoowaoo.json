@@ -1,0 +1,20 @@
+{
+  "name": "waoowaoo",
+  "url": "https://github.com/waooAI/waoowaoo",
+  "description": "首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "ai-agent",
+    "ai-agents",
+    "automation",
+    "film-production"
+  ],
+  "github": "https://github.com/waooAI/waoowaoo",
+  "stars": 15106,
+  "language": "TypeScript",
+  "pushed_at": "2026-09-21",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

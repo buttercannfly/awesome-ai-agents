@@ -1,0 +1,21 @@
+{
+  "name": "leon",
+  "url": "https://github.com/leon-ai/leon",
+  "description": "Leon is your open-source personal assistant.",
+  "category": "personal-assistant-agents",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-assistant",
+    "artificial-intelligence"
+  ],
+  "github": "https://github.com/leon-ai/leon",
+  "license": "MIT",
+  "stars": 17791,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Ralph Claude Code",
+  "url": "https://github.com/frankbria/ralph-claude-code",
+  "description": "Autonomous AI development loop for Claude Code with intelligent exit detection",
+  "category": "coding-agents",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "ai-development"
+  ],
+  "github": "https://github.com/frankbria/ralph-claude-code",
+  "license": "MIT",
+  "stars": 9749,
+  "language": "Shell",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "siyuan",
+  "url": "https://github.com/siyuan-note/siyuan",
+  "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+  "category": "personal-assistant-agents",
+  "tags": [
+    "ai-agent",
+    "knowledge-base",
+    "local-first",
+    "markdown"
+  ],
+  "github": "https://github.com/siyuan-note/siyuan",
+  "license": "AGPL-3.0",
+  "stars": 47743,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

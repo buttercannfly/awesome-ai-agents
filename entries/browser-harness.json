@@ -1,0 +1,21 @@
+{
+  "name": "Browser Harness",
+  "url": "https://github.com/browser-use/browser-harness",
+  "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
+  "category": "browser-computer-use",
+  "tags": [
+    "ai-agent",
+    "browser-agent",
+    "browser-automation",
+    "browser-infrastructure"
+  ],
+  "github": "https://github.com/browser-use/browser-harness",
+  "license": "MIT",
+  "stars": 19531,
+  "language": "Python",
+  "pushed_at": "2026-12-14",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

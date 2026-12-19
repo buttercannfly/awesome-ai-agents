@@ -1,0 +1,21 @@
+{
+  "name": "Web Ui",
+  "url": "https://github.com/browser-use/web-ui",
+  "description": "️ Run AI Agent in your browser.",
+  "category": "browser-computer-use",
+  "tags": [
+    "ai-agent",
+    "browser-automation",
+    "browser-use-box",
+    "cloud-browser"
+  ],
+  "github": "https://github.com/browser-use/web-ui",
+  "license": "MIT",
+  "stars": 16699,
+  "language": "Python",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

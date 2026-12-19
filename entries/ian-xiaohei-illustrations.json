@@ -1,0 +1,20 @@
+{
+  "name": "Ian Xiaohei Illustrations",
+  "url": "https://github.com/helloianneo/ian-xiaohei-illustrations",
+  "description": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "chinese",
+    "codex-skill",
+    "handdrawn"
+  ],
+  "github": "https://github.com/helloianneo/ian-xiaohei-illustrations",
+  "license": "MIT",
+  "stars": 13590,
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

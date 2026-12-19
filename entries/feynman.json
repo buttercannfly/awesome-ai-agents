@@ -1,0 +1,21 @@
+{
+  "name": "feynman",
+  "url": "https://github.com/Companion-Inc/feynman",
+  "description": "The open source AI research agent.",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "arxiv",
+    "cli",
+    "literature-review"
+  ],
+  "github": "https://github.com/Companion-Inc/feynman",
+  "license": "MIT",
+  "stars": 10248,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

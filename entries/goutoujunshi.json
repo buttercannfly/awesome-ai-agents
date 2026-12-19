@@ -1,0 +1,21 @@
+{
+  "name": "goutoujunshi",
+  "url": "https://github.com/shengjidaguai-china/goutoujunshi",
+  "description": "一个先接住情绪、再分析关系并给出可执行策略的 Codex 恋爱军师，内置心理、法律、社会、人文、哲学、婚姻家庭与性学知识库，支持多元关系。",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "chinese",
+    "codex",
+    "codex-skill"
+  ],
+  "github": "https://github.com/shengjidaguai-china/goutoujunshi",
+  "license": "MIT",
+  "stars": 10911,
+  "language": "Python",
+  "pushed_at": "2026-09-20",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

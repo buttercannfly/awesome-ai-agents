@@ -1,0 +1,20 @@
+{
+  "name": "Ekko Studio",
+  "url": "https://github.com/EKKOLearnAI/ekko-studio",
+  "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+  "category": "browser-computer-use",
+  "tags": [
+    "agent",
+    "ai-agent",
+    "chat-ui",
+    "coding-agents"
+  ],
+  "github": "https://github.com/EKKOLearnAI/ekko-studio",
+  "stars": 12034,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

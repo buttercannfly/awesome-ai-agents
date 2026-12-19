@@ -1,0 +1,21 @@
+{
+  "name": "GenericAgent",
+  "url": "https://github.com/lsdefine/GenericAgent",
+  "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
+  "category": "browser-computer-use",
+  "tags": [
+    "ai-agent",
+    "automation",
+    "autonomous-agent",
+    "browser-automation"
+  ],
+  "github": "https://github.com/lsdefine/GenericAgent",
+  "license": "MIT",
+  "stars": 14585,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "presenton",
+  "url": "https://github.com/presenton/presenton",
+  "description": "Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)",
+  "category": "other",
+  "tags": [
+    "ai-agent",
+    "ai-presentation",
+    "api",
+    "gamma"
+  ],
+  "github": "https://github.com/presenton/presenton",
+  "license": "Apache-2.0",
+  "stars": 12371,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

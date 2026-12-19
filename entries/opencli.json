@@ -1,0 +1,21 @@
+{
+  "name": "OpenCLI",
+  "url": "https://github.com/jackwener/OpenCLI",
+  "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+  "category": "browser-computer-use",
+  "tags": [
+    "agent-browser",
+    "ai-agent",
+    "ai-agents",
+    "ai-tools"
+  ],
+  "github": "https://github.com/jackwener/OpenCLI",
+  "license": "Apache-2.0",
+  "stars": 33617,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

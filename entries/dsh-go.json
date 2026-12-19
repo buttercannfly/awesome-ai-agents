@@ -1,0 +1,21 @@
+{
+  "name": "Dsh Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent"
+  ],
+  "github": "https://github.com/ccch1mneyyy/dsh-Go",
+  "license": "AGPL-3.0",
+  "stars": 64474,
+  "language": "Dart",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

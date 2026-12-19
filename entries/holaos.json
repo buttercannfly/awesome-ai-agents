@@ -1,0 +1,20 @@
+{
+  "name": "holaOS",
+  "url": "https://github.com/holaboss-ai/holaOS",
+  "description": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex),...",
+  "category": "browser-computer-use",
+  "tags": [
+    "agent",
+    "agent-harness",
+    "agent-os",
+    "agentic"
+  ],
+  "github": "https://github.com/holaboss-ai/holaOS",
+  "stars": 11254,
+  "language": "TypeScript",
+  "pushed_at": "2026-11-21",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

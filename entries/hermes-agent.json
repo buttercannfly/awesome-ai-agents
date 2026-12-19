@@ -1,0 +1,20 @@
+{
+  "name": "Hermes Agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "category": "coding-agents",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "anthropic"
+  ],
+  "github": "https://github.com/NousResearch/hermes-agent",
+  "stars": 274381,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

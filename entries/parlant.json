@@ -1,0 +1,21 @@
+{
+  "name": "parlant",
+  "url": "https://github.com/emcie-co/parlant",
+  "description": "Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "customer-experience",
+    "customer-service",
+    "customer-success"
+  ],
+  "github": "https://github.com/emcie-co/parlant",
+  "license": "Apache-2.0",
+  "stars": 18423,
+  "language": "Python",
+  "pushed_at": "2026-11-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "TencentDB Agent Memory",
+  "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+  "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and...",
+  "category": "coding-agents",
+  "tags": [
+    "agent",
+    "ai-agent",
+    "embedding",
+    "llm"
+  ],
+  "github": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+  "stars": 31548,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

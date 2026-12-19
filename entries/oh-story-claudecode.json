@@ -1,0 +1,21 @@
+{
+  "name": "Oh Story Claudecode",
+  "url": "https://github.com/zenstory-ai/oh-story-claudecode",
+  "description": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+  "category": "coding-agents",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "ai-novel-writing",
+    "ai-writing"
+  ],
+  "github": "https://github.com/zenstory-ai/oh-story-claudecode",
+  "license": "MIT",
+  "stars": 9560,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

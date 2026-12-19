@@ -1,0 +1,21 @@
+{
+  "name": "AgentGuide",
+  "url": "https://github.com/adongwanai/AgentGuide",
+  "description": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
+  "category": "coding-agents",
+  "tags": [
+    "agentic-rl",
+    "agenticrag",
+    "ai-agent",
+    "claude-code"
+  ],
+  "github": "https://github.com/adongwanai/AgentGuide",
+  "license": "CC-BY-4.0",
+  "stars": 12880,
+  "language": "MDX",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

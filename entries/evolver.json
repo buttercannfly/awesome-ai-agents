@@ -1,0 +1,21 @@
+{
+  "name": "evolver",
+  "url": "https://github.com/EvoMap/evolver",
+  "description": "The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai",
+  "category": "coding-agents",
+  "tags": [
+    "a2a",
+    "agent-evolution",
+    "agent-framework",
+    "agent-protocol"
+  ],
+  "github": "https://github.com/EvoMap/evolver",
+  "license": "GPL-3.0",
+  "stars": 8722,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "E2B",
+  "url": "https://github.com/e2b-dev/E2B",
+  "description": "Open-source, secure environment with real-world tools for enterprise-grade agents.",
+  "category": "coding-agents",
+  "tags": [
+    "agent",
+    "ai",
+    "ai-agent",
+    "ai-agents"
+  ],
+  "github": "https://github.com/e2b-dev/E2B",
+  "license": "Apache-2.0",
+  "stars": 15293,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

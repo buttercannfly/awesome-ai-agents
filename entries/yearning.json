@@ -1,0 +1,21 @@
+{
+  "name": "Yearning",
+  "url": "https://github.com/cookieY/Yearning",
+  "description": "AI Agentic SQL Review & Database Change Governance Platform for MySQL, PostgreSQL, TiDB, OceanBase & PolarDB",
+  "category": "vertical-agents",
+  "tags": [
+    "agentic-ai",
+    "ai-agent",
+    "database",
+    "database-governance"
+  ],
+  "github": "https://github.com/cookieY/Yearning",
+  "license": "AGPL-3.0",
+  "stars": 8993,
+  "language": "Go",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

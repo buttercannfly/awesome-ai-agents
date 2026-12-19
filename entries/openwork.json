@@ -1,0 +1,20 @@
+{
+  "name": "openwork",
+  "url": "https://github.com/different-ai/openwork",
+  "description": "The open-source alternative to Claude Cowork (powered by opencode)",
+  "category": "browser-computer-use",
+  "tags": [
+    "ai-agent",
+    "ai-agents",
+    "claude-cowork",
+    "claude-cowork-alternativ"
+  ],
+  "github": "https://github.com/different-ai/openwork",
+  "stars": 24823,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

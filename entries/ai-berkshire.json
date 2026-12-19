@@ -1,0 +1,21 @@
+{
+  "name": "Ai Berkshire",
+  "url": "https://github.com/xbtlin/ai-berkshire",
+  "description": "AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' methodologies +...",
+  "category": "coding-agents",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "anthropic",
+    "berkshire-hathaway"
+  ],
+  "github": "https://github.com/xbtlin/ai-berkshire",
+  "license": "MIT",
+  "stars": 17508,
+  "language": "HTML",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

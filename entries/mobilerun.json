@@ -1,0 +1,21 @@
+{
+  "name": "mobilerun",
+  "url": "https://github.com/droidrun/mobilerun",
+  "description": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and phone benchmarks,...",
+  "category": "coding-agents",
+  "tags": [
+    "agent-testing",
+    "ai",
+    "ai-agent",
+    "ai-framework"
+  ],
+  "github": "https://github.com/droidrun/mobilerun",
+  "license": "MIT",
+  "stars": 10406,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

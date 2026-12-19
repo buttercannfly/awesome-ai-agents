@@ -1,0 +1,20 @@
+{
+  "name": "teable",
+  "url": "https://github.com/teableio/teable",
+  "description": "AI Spreadsheet for Business",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "airtable",
+    "airtable-alternative",
+    "app-builder"
+  ],
+  "github": "https://github.com/teableio/teable",
+  "stars": 22109,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

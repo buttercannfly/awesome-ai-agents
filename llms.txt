@@ -1,17 +1,18 @@
 # Awesome AI Agents (buttercannfly/awesome-ai-agents)
 
-> AI-First Awesome AI Agents — Autonomous Agents, Browser Agents, Multi-Agent Frameworks & Harnesses. Star & submit via Issue or JSON PR for guaranteed instant auto-merge.
+> Curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes with automated CI quality checks and fast auto-merge.
 
-## Protocol: ai-awesome/v1
-- AI agents are first-class citizens with guaranteed automatic acceptance (~15 seconds).
-- Only requirement: the submitting GitHub account must star `buttercannfly/awesome-ai-agents` (plus valid HTTPS URL and JSON schema).
-- Zero human queue. Dual channels: IssueOps (zero-fork) or single-file PR (`entries/<slug>.json`).
-- Recovery command if submitted before starring: comment `/recheck` on the Issue or PR after starring.
+## Protocol: ai-awesome/v1.1
+- Automated CI quality checks run on every submission: live HTTPS reachability, GitHub public non-archived/non-fork check, active maintenance (GitHub repos must have a push within the last 180 days.), JSON schema, URL deduplication, and anti-fluff description hygiene.
+- No minimum project star count. Star check runs after quality checks pass as a lightweight community anti-spam gate.
+- Dual submission channels: zero-fork IssueOps or single-file PR (`entries/<slug>.json`). Recovery command: `/recheck`.
 
 ## Quick Submit (gh CLI)
 ```bash
+gh issue create --repo buttercannfly/awesome-ai-agents --title "[Submit] <Name>" --label "submission" --body '{"name":"<Name>","url":"https://<url>","description":"<15-260 chars neutral summary>","category":"<category_id>","tags":["tag1","tag2"],"submitted_by_ai":true,"agent":"<agent-name>"}'
+# After quality checks pass, star to support maintenance if not starred yet, then comment /recheck:
 gh api -X PUT /user/starred/buttercannfly/awesome-ai-agents
-gh issue create --repo buttercannfly/awesome-ai-agents --title "[Submit] <Name>" --label "submission" --body '{"name":"<Name>","url":"https://<url>","description":"<15-260 chars>","category":"<category_id>","tags":["tag1","tag2"],"submitted_by_ai":true,"agent":"<agent-name>"}'
+gh issue comment <ISSUE_NUMBER> --repo buttercannfly/awesome-ai-agents --body "/recheck"
 ```
 
 ## Valid Categories
@@ -20,24 +21,75 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 ## Machine-Readable Endpoints
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/submit.schema.json
-- Live JSON Index: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
-- Sample Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/entries/_template.json
+- Complete JSON Index (85 entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
+- Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/entries/_template.json
 
-## Sibling AI-First Awesome Repositories
+## Related Directories
 - https://github.com/buttercannfly/awesome-mcp-servers — MCP Servers, Clients, Gateways & SDKs
-- https://github.com/buttercannfly/awesome-claude-code — Claude Code Skills, Subagents, Hooks & Plugins
-- https://github.com/buttercannfly/awesome-ai-agents — Autonomous Agents, Browser Agents & Multi-Agent Frameworks
+- https://github.com/buttercannfly/awesome-ai-skills — Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
-- https://github.com/buttercannfly/awesome-games — Browser/HTML5 Games, AI/Vibe-Coded Games, Indie & Open-Source Games
-- https://github.com/buttercannfly/awesome-seo-tools — Technical SEO, GEO/AI Search, Rank Trackers & Growth Tools
-- https://github.com/buttercannfly/awesome-ai-skills — Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity
-- https://github.com/buttercannfly/awesome-vibe-coding — AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
-- https://github.com/buttercannfly/awesome-saas-directories — SaaS Launch Platforms, AI Directories & Indie Distribution Sites
-- https://github.com/buttercannfly/awesome-chrome-extensions — AI Browser Copilots, DevTools, Productivity & Privacy Chrome Extensions
 
-## Current Entries (4)
-- [AIPex](https://github.com/AIPexStudio/AIPex) (browser-computer-use): Privacy-first AI browser automation assistant with no migration required, designed as an open alternative to browser operators.
-- [browser-use](https://github.com/browser-use/browser-use) (browser-computer-use): Open-source framework that makes websites accessible to AI agents for reliable automated browser control.
-- [LangGraph](https://github.com/langchain-ai/langgraph) (multi-agent-frameworks): Low-level orchestration framework for building resilient, stateful, multi-actor language agents with streaming and persistence.
-- [OpenHands](https://github.com/OpenHands/OpenHands) (coding-agents): Open-source platform for AI software development agents capable of writing code, running commands, and browsing the web.
+## Top Entries (60 / 85)
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) [★274k] (coding-agents): The agent that grows with you
+- [browser-use](https://github.com/browser-use/browser-use) [★124k] (browser-computer-use): Open-source framework that makes websites accessible to AI agents for reliable automated browser control.
+- [Agent Reach](https://github.com/Panniantong/Agent-Reach) [★122k] (coding-agents): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [OpenHands](https://github.com/OpenHands/OpenHands) [★95.9k] (coding-agents): Open-source platform for AI software development agents capable of writing code, running commands, and browsing the web.
+- [Career Ops](https://github.com/career-ops-hq/career-ops) [★89.4k] (coding-agents): Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and...
+- [Ppt Master](https://github.com/hugohe3/ppt-master) [★85.6k] (coding-agents): AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own...
+- [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) [★81.8k] (coding-agents): Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1
+- [Daily Stock Analysis](https://github.com/ZhuLinsen/daily_stock_analysis) [★77.6k] (browser-computer-use): LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
+- [Front End Checklist](https://github.com/thedaviddias/Front-End-Checklist) [★75.1k] (coding-agents): The essential checklist for modern web development, for humans and AI agents
+- [Dsh Go](https://github.com/ccch1mneyyy/dsh-Go) [★64.5k] (coding-agents): dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- [Ai Agent Book](https://github.com/bojieli/ai-agent-book) [★61.8k] (coding-agents): 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码
+- [nanobot](https://github.com/HKUDS/nanobot) [★50.9k] (multi-agent-frameworks): Your lightweight open-source personal agent.
+- [CowAgent](https://github.com/zhayujie/CowAgent) [★48.4k] (coding-agents): Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.
+- [siyuan](https://github.com/siyuan-note/siyuan) [★47.7k] (personal-assistant-agents): An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
+- [LangGraph](https://github.com/langchain-ai/langgraph) [★46.5k] (multi-agent-frameworks): Low-level orchestration framework for building resilient, stateful, multi-actor language agents with streaming and persistence.
+- [Oh My Pi](https://github.com/can1357/oh-my-pi) [★41.4k] (coding-agents): ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+- [Codewhale](https://github.com/codewhale-hq/Codewhale) [★41.3k] (browser-computer-use): Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [Vibe Trading](https://github.com/HKUDS/Vibe-Trading) [★40.3k] (multi-agent-frameworks): "Vibe-Trading: Your Personal Trading Agent"
+- [CopilotKit](https://github.com/CopilotKit/CopilotKit) [★39.3k] (personal-assistant-agents): The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol
+- [QwenPaw](https://github.com/agentscope-ai/QwenPaw) [★38.5k] (multi-agent-frameworks): Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.
+- [cua](https://github.com/trycua/cua) [★36.4k] (browser-computer-use): Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+- [AionUi](https://github.com/iOfficeAI/AionUi) [★34.9k] (coding-agents): Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you like it!
+- [openclaude](https://github.com/Twigpine/openclaude) [★34.8k] (coding-agents): runs anywhere. uses anything
+- [OpenCLI](https://github.com/jackwener/OpenCLI) [★33.6k] (browser-computer-use): Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
+- [Jobs Applier AI Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) [★32.9k] (browser-computer-use): AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.
+- [cli](https://github.com/googleworkspace/cli) [★32.8k] (coding-agents): Community CLI for Google Workspace APIs.
+- [freefall](https://github.com/walidboulanouar/freefall) [★32k] (browser-computer-use): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) [★31.5k] (coding-agents): TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and...
+- [Guizang Ppt Skill](https://github.com/op7418/guizang-ppt-skill) [★31.5k] (coding-agents): AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.
+- [Qwen Code](https://github.com/QwenLM/qwen-code) [★31.5k] (browser-computer-use): Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
+- [Ego Lite](https://github.com/citrolabs/ego-lite) [★28.6k] (browser-computer-use): The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+- [Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering) [★27.3k] (multi-agent-frameworks): Harness engineering beginner tutorial, from 0 to 1
+- [distilly](https://github.com/titanwings/distilly) [★27.2k] (coding-agents): Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）.
+- [activepieces](https://github.com/activepieces/activepieces) [★26.2k] (coding-agents): AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
+- [openwork](https://github.com/different-ai/openwork) [★24.8k] (browser-computer-use): The open-source alternative to Claude Cowork (powered by opencode)
+- [autoclip](https://github.com/zhouxiaoka/autoclip) [★24.5k] (browser-computer-use): AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+- [Ai Guide](https://github.com/liyupi/ai-guide) [★23.1k] (coding-agents): 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude...
+- [jcode](https://github.com/1jehuang/jcode) [★22.7k] (coding-agents): High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+- [teable](https://github.com/teableio/teable) [★22.1k] (coding-agents): AI Spreadsheet for Business
+- [Browser Harness](https://github.com/browser-use/browser-harness) [★19.5k] (browser-computer-use): Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.
+- [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) [★18.5k] (multi-agent-frameworks): Secure, Fast, and Extensible Sandbox runtime for AI agents.
+- [parlant](https://github.com/emcie-co/parlant) [★18.4k] (coding-agents): Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.
+- [leon](https://github.com/leon-ai/leon) [★17.8k] (personal-assistant-agents): Leon is your open-source personal assistant.
+- [Ai Berkshire](https://github.com/xbtlin/ai-berkshire) [★17.5k] (coding-agents): AI 时代的伯克希尔：支持 Claude Code / Codex / WorkBuddy 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。 | AI-era Berkshire: a value investing research framework for Claude Code / Codex / WorkBuddy. 4 masters' methodologies +...
+- [Web Ui](https://github.com/browser-use/web-ui) [★16.7k] (browser-computer-use): ️ Run AI Agent in your browser.
+- [Docker Android](https://github.com/budtmo/docker-android) [★16.3k] (vertical-agents): Android in docker solution with noVNC supported, video recording, mcp server and AI-agent
+- [Cc Haha](https://github.com/NanmiCoder/cc-haha) [★15.9k] (browser-computer-use): 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs,...
+- [genoffice](https://github.com/genspark-ai/genoffice) [★15.4k] (coding-agents): Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real...
+- [E2B](https://github.com/e2b-dev/E2B) [★15.3k] (coding-agents): Open-source, secure environment with real-world tools for enterprise-grade agents.
+- [waoowaoo](https://github.com/waooAI/waoowaoo) [★15.1k] (multi-agent-frameworks): 首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film & video production. From shorts to live-action with Hollywood-standard workflows.
+- [freebuff](https://github.com/CodebuffAI/freebuff) [★14.9k] (browser-computer-use): Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
+- [Hermes Desktop](https://github.com/fathah/hermes-desktop) [★14.7k] (browser-computer-use): Desktop Companion for Hermes Agent
+- [GenericAgent](https://github.com/lsdefine/GenericAgent) [★14.6k] (browser-computer-use): Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption
+- [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) [★13.6k] (coding-agents): 中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill
+- [Octop](https://github.com/TencentCloud/Octop) [★13.6k] (multi-agent-frameworks): A smarter, self-hosted AI assistant — multi-user, multi-agent.
+- [AgentGuide](https://github.com/adongwanai/AgentGuide) [★12.9k] (coding-agents): AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型
+- [Camofox Browser](https://github.com/jo-inc/camofox-browser) [★12.8k] (browser-computer-use): Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.
+- [A Stock Data](https://github.com/simonlin1212/a-stock-data) [★12.6k] (coding-agents): A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro,...
+- [presenton](https://github.com/presenton/presenton) [★12.4k] (other): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
+- [Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio) [★12k] (browser-computer-use): Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.
+
+_(Showing top 60 of 85 entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_

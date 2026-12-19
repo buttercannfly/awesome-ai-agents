@@ -1,0 +1,21 @@
+{
+  "name": "cli",
+  "url": "https://github.com/googleworkspace/cli",
+  "description": "Community CLI for Google Workspace APIs.",
+  "category": "coding-agents",
+  "tags": [
+    "agent-skills",
+    "ai-agent",
+    "automation",
+    "cli"
+  ],
+  "github": "https://github.com/googleworkspace/cli",
+  "license": "Apache-2.0",
+  "stars": 32820,
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "inkos",
+  "url": "https://github.com/Narcooo/inkos",
+  "description": "Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content",
+  "category": "other",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-game",
+    "ai-writing"
+  ],
+  "github": "https://github.com/Narcooo/inkos",
+  "license": "AGPL-3.0",
+  "stars": 11811,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "CopilotKit",
+  "url": "https://github.com/CopilotKit/CopilotKit",
+  "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol",
+  "category": "personal-assistant-agents",
+  "tags": [
+    "agent",
+    "agent-native",
+    "agentic-ai",
+    "agents"
+  ],
+  "github": "https://github.com/CopilotKit/CopilotKit",
+  "license": "MIT",
+  "stars": 39329,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Octop",
+  "url": "https://github.com/TencentCloud/Octop",
+  "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "agent",
+    "agentic-ai",
+    "ai",
+    "ai-agent"
+  ],
+  "github": "https://github.com/TencentCloud/Octop",
+  "license": "MIT",
+  "stars": 13577,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

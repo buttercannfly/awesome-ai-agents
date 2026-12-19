@@ -1,0 +1,20 @@
+{
+  "name": "openclaude",
+  "url": "https://github.com/Twigpine/openclaude",
+  "description": "runs anywhere. uses anything",
+  "category": "coding-agents",
+  "tags": [
+    "ai",
+    "ai-agent",
+    "ai-tools",
+    "cli"
+  ],
+  "github": "https://github.com/Twigpine/openclaude",
+  "stars": 34833,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

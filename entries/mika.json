@@ -1,0 +1,21 @@
+{
+  "name": "Mika",
+  "url": "https://github.com/wangzan101/Mika",
+  "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+  "category": "other",
+  "tags": [
+    "accessibility",
+    "ai-agent",
+    "android",
+    "automation"
+  ],
+  "github": "https://github.com/wangzan101/Mika",
+  "license": "Apache-2.0",
+  "stars": 11742,
+  "language": "Kotlin",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Bindu",
+  "url": "https://github.com/GetBindu/Bindu",
+  "description": "Bindu: The identity, communication, and payments layer for AI agents.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "a2a",
+    "agent-communication",
+    "agent-orchestration",
+    "ai-agent"
+  ],
+  "github": "https://github.com/GetBindu/Bindu",
+  "stars": 9901,
+  "language": "Python",
+  "pushed_at": "2026-12-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

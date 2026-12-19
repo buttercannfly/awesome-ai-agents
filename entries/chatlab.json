@@ -1,0 +1,21 @@
+{
+  "name": "ChatLab",
+  "url": "https://github.com/ChatLab/ChatLab",
+  "description": "Local-first chat history analyzer with AI. | 本地优先的 AI 聊天记录分析工具",
+  "category": "personal-assistant-agents",
+  "tags": [
+    "ai-agent",
+    "chat-analyzer",
+    "chat-history",
+    "data-analysis"
+  ],
+  "github": "https://github.com/ChatLab/ChatLab",
+  "license": "AGPL-3.0",
+  "stars": 7810,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

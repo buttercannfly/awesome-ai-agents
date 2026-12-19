@@ -1,0 +1,21 @@
+{
+  "name": "Mini Swe Agent",
+  "url": "https://github.com/SWE-agent/mini-swe-agent",
+  "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+  "category": "coding-agents",
+  "tags": [
+    "agent",
+    "agentic-ai",
+    "agentic-ai-cli",
+    "ai"
+  ],
+  "github": "https://github.com/SWE-agent/mini-swe-agent",
+  "license": "MIT",
+  "stars": 10690,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

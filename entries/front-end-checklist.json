@@ -1,0 +1,21 @@
+{
+  "name": "Front End Checklist",
+  "url": "https://github.com/thedaviddias/Front-End-Checklist",
+  "description": "The essential checklist for modern web development, for humans and AI agents",
+  "category": "coding-agents",
+  "tags": [
+    "ai-agent",
+    "ai-agents",
+    "checklist",
+    "css"
+  ],
+  "github": "https://github.com/thedaviddias/Front-End-Checklist",
+  "license": "MIT",
+  "stars": 75051,
+  "language": "MDX",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
