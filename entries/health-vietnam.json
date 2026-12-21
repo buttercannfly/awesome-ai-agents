@@ -1,0 +1,18 @@
+{
+  "name": "Health Vietnam",
+  "url": "https://github.com/healthvietnam/healthvietnam.com",
+  "description": "Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory.",
+  "category": "vertical-agents",
+  "tags": [
+    "healthcare",
+    "mcp",
+    "agent-skills",
+    "clinical-tools",
+    "vietnam"
+  ],
+  "github": "https://github.com/healthvietnam/healthvietnam.com",
+  "license": "CC-BY-4.0",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
