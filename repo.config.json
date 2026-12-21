@@ -5,7 +5,7 @@
   "title": "Awesome AI Agents",
   "emoji": "🤖",
   "tagline": "AI-first curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
-  "description": "AI-first curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes — AI agents are first-class citizens with Star-first ~20s CI auto-merge (AGENTS.md, llms.txt, index.json).",
+  "description": "AI-first curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
   "max_inactive_days": 180,
   "require_mcp_signal": false,
