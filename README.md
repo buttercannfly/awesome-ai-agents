@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-89-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-90-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-agents/](https://buttercannfly.github.io/awesome/ai-agents/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **89** live-verified entries · **88** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **90** live-verified entries · **88** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -75,6 +75,7 @@ gh issue create --repo buttercannfly/awesome-ai-agents \
 ## 🆕 Recently Added
 
 - [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `#ai-agents` `#mcp` `#a2a` · `2026-12-22`
+- [FirstSales](https://firstsales.io/) — AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. — `#sales` `#ai-sdr` `#cold-email` · `2026-12-22`
 - [PTALK Voice Hardware Agents](https://en.ptalkai.com/) — Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `#voice-agents` `#ai-hardware` `#multilingual` · `2026-12-22`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory. — `★6` · `CC-BY-4.0` · `#healthcare` `#mcp` `#agent-skills` · `2026-12-21`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Kotlin and Jetpack Compose AI phone assistant and coding workspace for Android 11+ with Arabic RTL/English UI, BYOK multi-model support, optional Accessibility and Shizuku automation without root, Plan/Build modes, and MCP connectors. — `★1` · `Kotlin` · `MIT` · `#android` `#ai-agent` `#mcp` · `2026-12-21`
@@ -91,7 +92,7 @@ gh issue create --repo buttercannfly/awesome-ai-agents \
 | `personal-assistant-agents` | Personal Assistants &amp; Local Agents | 6 |
 | `memory-sandboxes` | Agent Memory, Sandboxes &amp; Runtimes | 0 |
 | `benchmarks-evals` | Benchmarks, Evals &amp; Observability | 0 |
-| `vertical-agents` | Vertical &amp; Domain Agents | 4 |
+| `vertical-agents` | Vertical &amp; Domain Agents | 5 |
 | `other` | Other AI Agents | 5 |
 
 ---
@@ -104,7 +105,7 @@ gh issue create --repo buttercannfly/awesome-ai-agents \
 - [Personal Assistants & Local Agents](#personal-assistants-local-agents) (6)
 - [Agent Memory, Sandboxes & Runtimes](#agent-memory-sandboxes-runtimes) (0)
 - [Benchmarks, Evals & Observability](#benchmarks-evals-observability) (0)
-- [Vertical & Domain Agents](#vertical-domain-agents) (4)
+- [Vertical & Domain Agents](#vertical-domain-agents) (5)
 - [Other AI Agents](#other-ai-agents) (5)
 
 ---
@@ -218,6 +219,7 @@ _No entries in this category yet. Submit a verified project with `"category": "b
 - [Docker Android](https://github.com/budtmo/docker-android) — Android in docker solution with noVNC supported, video recording, mcp server and AI-agent — `★16.3k` · `Python` · `#ai-agent` `#android` `#android-emulator`
 - [Yearning](https://github.com/cookieY/Yearning) — AI Agentic SQL Review &amp; Database Change Governance Platform for MySQL, PostgreSQL, TiDB, OceanBase &amp; PolarDB — `★9k` · `Go` · `AGPL-3.0` · `#agentic-ai` `#ai-agent` `#database`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory. — `★6` · `CC-BY-4.0` · `#healthcare` `#mcp` `#agent-skills`
+- [FirstSales](https://firstsales.io/) — AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. — `#sales` `#ai-sdr` `#cold-email`
 - [PTALK Voice Hardware Agents](https://en.ptalkai.com/) — Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `#voice-agents` `#ai-hardware` `#multilingual`
 
 ### Other AI Agents
@@ -255,4 +257,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **89** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **90** · Updated: 2026-12-22_

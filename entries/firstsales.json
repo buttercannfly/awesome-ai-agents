@@ -1,0 +1,17 @@
+{
+  "name": "FirstSales",
+  "url": "https://firstsales.io",
+  "description": "AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers.",
+  "category": "vertical-agents",
+  "tags": [
+    "sales",
+    "ai-sdr",
+    "cold-email",
+    "outreach"
+  ],
+  "affiliation": true,
+  "submitted_by": "uditgoenka",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-22"
+}

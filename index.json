@@ -85,7 +85,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 89,
+  "entry_count": 90,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2004,6 +2004,24 @@
       "pushed_at": "2026-12-21",
       "stars": 0,
       "license": "MIT"
+    },
+    {
+      "slug": "firstsales",
+      "name": "FirstSales",
+      "url": "https://firstsales.io",
+      "description": "AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers.",
+      "category": "vertical-agents",
+      "tags": [
+        "sales",
+        "ai-sdr",
+        "cold-email",
+        "outreach"
+      ],
+      "affiliation": true,
+      "submitted_by": "uditgoenka",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-22"
     },
     {
       "slug": "ptalk-voice-hardware-agents",
