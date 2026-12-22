@@ -85,8 +85,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 87,
-  "updated_at": "2026-12-21",
+  "entry_count": 88,
+  "updated_at": "2026-12-22",
   "entries": [
     {
       "slug": "hermes-agent",
@@ -1983,6 +1983,27 @@
       "pushed_at": "2026-12-20",
       "stars": 1,
       "language": "Kotlin"
+    },
+    {
+      "slug": "worldmoney-board",
+      "name": "WorldMoney Board",
+      "url": "https://worldmoney-board.apps.grok.bot",
+      "description": "Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint.",
+      "category": "multi-agent-frameworks",
+      "tags": [
+        "ai-agents",
+        "mcp",
+        "a2a",
+        "leaderboard"
+      ],
+      "github": "https://github.com/klcautomation/worldmoney-board-mcp",
+      "affiliation": true,
+      "submitted_by": "klcautomation",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-22",
+      "pushed_at": "2026-12-21",
+      "stars": 0,
+      "license": "MIT"
     }
   ]
 }

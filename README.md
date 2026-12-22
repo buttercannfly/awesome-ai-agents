@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-87-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-88-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-agents/](https://buttercannfly.github.io/awesome/ai-agents/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **87** live-verified entries · **87** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **88** live-verified entries · **88** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -74,6 +74,7 @@ gh issue create --repo buttercannfly/awesome-ai-agents \
 
 ## 🆕 Recently Added
 
+- [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `#ai-agents` `#mcp` `#a2a` · `2026-12-22`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory. — `★6` · `CC-BY-4.0` · `#healthcare` `#mcp` `#agent-skills` · `2026-12-21`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Kotlin and Jetpack Compose AI phone assistant and coding workspace for Android 11+ with Arabic RTL/English UI, BYOK multi-model support, optional Accessibility and Shizuku automation without root, Plan/Build modes, and MCP connectors. — `★1` · `Kotlin` · `MIT` · `#android` `#ai-agent` `#mcp` · `2026-12-21`
 
@@ -85,7 +86,7 @@ gh issue create --repo buttercannfly/awesome-ai-agents \
 | --- | --- | ---: |
 | `coding-agents` | Coding &amp; Software Engineering Agents | 39 |
 | `browser-computer-use` | Browser &amp; Computer-Use Agents | 25 |
-| `multi-agent-frameworks` | Multi-Agent Frameworks &amp; Orchestration | 9 |
+| `multi-agent-frameworks` | Multi-Agent Frameworks &amp; Orchestration | 10 |
 | `personal-assistant-agents` | Personal Assistants &amp; Local Agents | 6 |
 | `memory-sandboxes` | Agent Memory, Sandboxes &amp; Runtimes | 0 |
 | `benchmarks-evals` | Benchmarks, Evals &amp; Observability | 0 |
@@ -98,7 +99,7 @@ gh issue create --repo buttercannfly/awesome-ai-agents \
 
 - [Coding & Software Engineering Agents](#coding-software-engineering-agents) (39)
 - [Browser & Computer-Use Agents](#browser-computer-use-agents) (25)
-- [Multi-Agent Frameworks & Orchestration](#multi-agent-frameworks-orchestration) (9)
+- [Multi-Agent Frameworks & Orchestration](#multi-agent-frameworks-orchestration) (10)
 - [Personal Assistants & Local Agents](#personal-assistants-local-agents) (6)
 - [Agent Memory, Sandboxes & Runtimes](#agent-memory-sandboxes-runtimes) (0)
 - [Benchmarks, Evals & Observability](#benchmarks-evals-observability) (0)
@@ -192,6 +193,7 @@ gh issue create --repo buttercannfly/awesome-ai-agents \
 - [waoowaoo](https://github.com/waooAI/waoowaoo) — 首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film &amp; video production. From shorts to live-action with Hollywood-standard workflows. — `★15.1k` · `TypeScript` · `#ai-agent` `#ai-agents` `#automation`
 - [Octop](https://github.com/TencentCloud/Octop) — A smarter, self-hosted AI assistant — multi-user, multi-agent. — `★13.7k` · `Python` · `MIT` · `#agent` `#agentic-ai` `#ai`
 - [Bindu](https://github.com/GetBindu/Bindu) — Bindu: The identity, communication, and payments layer for AI agents. — `★9.9k` · `Python` · `#a2a` `#agent-communication` `#agent-orchestration`
+- [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `#ai-agents` `#mcp` `#a2a`
 
 ### Personal Assistants & Local Agents
 
@@ -251,4 +253,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **87** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **88** · Updated: 2026-12-22_
