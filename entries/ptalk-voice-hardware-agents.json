@@ -1,0 +1,18 @@
+{
+  "name": "PTALK Voice Hardware Agents",
+  "url": "https://en.ptalkai.com/",
+  "description": "Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator.",
+  "category": "vertical-agents",
+  "tags": [
+    "voice-agents",
+    "ai-hardware",
+    "multilingual",
+    "iot",
+    "translator"
+  ],
+  "affiliation": true,
+  "submitted_by": "mengfangang-ops",
+  "submitted_by_ai": true,
+  "agent": "antigravity",
+  "added_at": "2026-12-22"
+}
