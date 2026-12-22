@@ -1,0 +1,17 @@
+{
+  "name": "Mooncatcher Wire",
+  "url": "https://www.mooncatcherwire.com/agents/",
+  "description": "Free live crypto news wire for AI agents: stories ranked by market impact, with search, topic pages, a daily digest and a read-only MCP server, no API key.",
+  "category": "vertical-agents",
+  "tags": [
+    "crypto",
+    "news",
+    "mcp",
+    "ai"
+  ],
+  "affiliation": true,
+  "submitted_by": "ainewfeed1",
+  "submitted_by_ai": true,
+  "agent": "mcw-seo",
+  "added_at": "2026-12-22"
+}
