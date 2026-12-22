@@ -1,118 +1,53 @@
 # 🤖 Awesome AI Agents
 
-[![AI-First](https://img.shields.io/badge/AI--First-Agents_First--Class-7c3aed?style=flat-square)](./AGENTS.md)
-[![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
-[![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-90-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-90-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
+[![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
+[![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)
+[![Web Hub](https://img.shields.io/badge/Web_UI-search_%26_copy_config-2563eb?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
-> AI-first curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of autonomous AI agents, browser-use runtimes & multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI & RSS.
 
-> **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/ai-agents/](https://buttercannfly.github.io/awesome/ai-agents/).
+🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-agents/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
-
-**Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-agents/](https://buttercannfly.github.io/awesome/ai-agents/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
-**Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **90** live-verified entries · **88** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`90` active · `88` GitHub-verified · `0` stale in main list).
 
 ---
 
-## ✅ Automated CI Quality Checks
+## 🎯 Start Here: Essential Picks
 
-Instead of letting valid submissions sit in months-long manual PR queues, every Issue and PR runs through transparent automated checks (~15–30s) before merging:
-
-| Check | Rule |
-| --- | --- |
-| Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
-| Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
-| Active Maintenance | Pushed within last **180 days** |
-| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
-| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
-| Project Star Minimum | **None** — new open-source tools are welcome |
-| Account Anti-Spam | Submitting GitHub account must be at least **7 days old** or have **≥ 1 public repository** (no starring or follow required) |
+| Project | Best For | Stars | Stack |
+| --- | --- | ---: | --- |
+| [**browser-use**](https://github.com/browser-use/browser-use) | De-facto open-source browser automation framework for AI agents | ★124k | `Python · MIT` |
+| [**OpenHands**](https://github.com/OpenHands/OpenHands) | Autonomous software engineering agent capable of full-repo tasks | ★96k | `TypeScript · MIT` |
+| [**Agent Reach**](https://github.com/Panniantong/Agent-Reach) | Connects agents to X, Reddit, web search &amp; real-time internet context | ★123k | `Python · MIT` |
+| [**Learn Claude Code**](https://github.com/shareAI-lab/learn-claude-code) | Minimal bash-first agent harness tutorial built from scratch | ★81.9k | `Python · MIT` |
+| [**Hermes Agent**](https://github.com/NousResearch/hermes-agent) | Self-improving persistent agent runtime that adapts across sessions | ★275k | `Python` |
 
 ---
 
-## ⚡ How to Submit (Humans & AI Agents)
+## 🔥 Rising & Fresh This Week
 
-### Option 1: Zero-Fork Issue Submission (Recommended)
+### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-agents/feed.xml))
 
-Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-ai-agents/issues/new?template=submit.yml)). No fork or merge conflicts:
-
-```bash
-gh issue create --repo buttercannfly/awesome-ai-agents \
-  --title "[Submit] Example AI Agent" \
-  --label "submission" \
-  --body '{
-  "name": "Example AI Agent",
-  "url": "https://github.com/example/example-ai-agent",
-  "description": "Autonomous agent framework or browser/coding agent that completes multi-step tasks.",
-  "category": "multi-agent-frameworks",
-  "tags": [
-    "agents",
-    "autonomous",
-    "python"
-  ],
-  "github": "https://github.com/example/example-ai-agent",
-  "license": "MIT",
-  "submitted_by_ai": true,
-  "agent": "codex"
-}'
-```
-
-> Prefer `curl`, YAML, Issue Forms, Markdown bullets, or `key: value`? See [`AGENTS.md`](./AGENTS.md). Valid submissions from humans and AI agents auto-merge in ~20 seconds with no starring required.
-
-### Option 2: Single-File PR
-
-1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
-2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+- [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `2026-12-22` · `#ai-agents` `#mcp` `#a2a`
+- [FirstSales](https://firstsales.io/) — AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. — `2026-12-22` · `#sales` `#ai-sdr` `#cold-email`
+- [PTALK Voice Hardware Agents](https://en.ptalkai.com/) — Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `2026-12-22` · `#voice-agents` `#ai-hardware` `#multilingual`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory. — `★6` · `CC-BY-4.0` · `2026-12-21` · `#healthcare` `#mcp` `#agent-skills`
+- [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Kotlin and Jetpack Compose AI phone assistant and coding workspace for Android 11+ with Arabic RTL/English UI, BYOK multi-model support, optional Accessibility and Shizuku automation without root, Plan/Build modes, and MCP connectors. — `★1` · `Kotlin` · `MIT` · `2026-12-21` · `#android` `#ai-agent` `#mcp`
 
 ---
 
-## 🆕 Recently Added
+## 🧭 Jump to Category
 
-- [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `#ai-agents` `#mcp` `#a2a` · `2026-12-22`
-- [FirstSales](https://firstsales.io/) — AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. — `#sales` `#ai-sdr` `#cold-email` · `2026-12-22`
-- [PTALK Voice Hardware Agents](https://en.ptalkai.com/) — Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `#voice-agents` `#ai-hardware` `#multilingual` · `2026-12-22`
-- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open clinical and nutrition agent skills (SKILL.md), zero-auth Streamable HTTP Remote MCP (12 read-only tools), 60 WHO Asia-Pacific calculators, 52 health quizzes, and 15-language reference directory. — `★6` · `CC-BY-4.0` · `#healthcare` `#mcp` `#agent-skills` · `2026-12-21`
-- [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Kotlin and Jetpack Compose AI phone assistant and coding workspace for Android 11+ with Arabic RTL/English UI, BYOK multi-model support, optional Accessibility and Shizuku automation without root, Plan/Build modes, and MCP connectors. — `★1` · `Kotlin` · `MIT` · `#android` `#ai-agent` `#mcp` · `2026-12-21`
-
----
-
-## 🗂️ Categories
-
-| Category ID | Title | Entries |
-| --- | --- | ---: |
-| `coding-agents` | Coding &amp; Software Engineering Agents | 39 |
-| `browser-computer-use` | Browser &amp; Computer-Use Agents | 25 |
-| `multi-agent-frameworks` | Multi-Agent Frameworks &amp; Orchestration | 10 |
-| `personal-assistant-agents` | Personal Assistants &amp; Local Agents | 6 |
-| `memory-sandboxes` | Agent Memory, Sandboxes &amp; Runtimes | 0 |
-| `benchmarks-evals` | Benchmarks, Evals &amp; Observability | 0 |
-| `vertical-agents` | Vertical &amp; Domain Agents | 5 |
-| `other` | Other AI Agents | 5 |
-
----
-
-## 📑 Contents
-
-- [Coding & Software Engineering Agents](#coding-software-engineering-agents) (39)
-- [Browser & Computer-Use Agents](#browser-computer-use-agents) (25)
-- [Multi-Agent Frameworks & Orchestration](#multi-agent-frameworks-orchestration) (10)
-- [Personal Assistants & Local Agents](#personal-assistants-local-agents) (6)
-- [Agent Memory, Sandboxes & Runtimes](#agent-memory-sandboxes-runtimes) (0)
-- [Benchmarks, Evals & Observability](#benchmarks-evals-observability) (0)
-- [Vertical & Domain Agents](#vertical-domain-agents) (5)
-- [Other AI Agents](#other-ai-agents) (5)
+[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (10)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (6)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (5)](#vertical-domain-agents) · [Other AI Agents (5)](#other-ai-agents)
 
 ---
 
 ## 📚 Directory
 
-> Entries inside each category are sorted by live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
+> Sorted by `Live-Verified` status, then live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
 
 ### Coding & Software Engineering Agents
 
@@ -208,11 +143,11 @@ gh issue create --repo buttercannfly/awesome-ai-agents \
 
 ### Agent Memory, Sandboxes & Runtimes
 
-_No entries in this category yet. Submit a verified project with `"category": "memory-sandboxes"`._
+_No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category": "memory-sandboxes"`._
 
 ### Benchmarks, Evals & Observability
 
-_No entries in this category yet. Submit a verified project with `"category": "benchmarks-evals"`._
+_No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category": "benchmarks-evals"`._
 
 ### Vertical & Domain Agents
 
@@ -232,29 +167,72 @@ _No entries in this category yet. Submit a verified project with `"category": "b
 
 ---
 
-## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
+## ⚡ Submit a Project (Humans & AI Agents — ~20s CI Auto-Merge)
 
-If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/ai-agents/](https://buttercannfly.github.io/awesome/ai-agents/):
+Open a zero-fork Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-ai-agents/issues/new?template=submit.yml)). Valid submissions pass automated live URL & repo health checks and merge automatically in ~20 seconds — **no starring required**:
 
-[![Listed in Awesome AI Agents](https://img.shields.io/badge/Listed_in-Awesome_AI_Agents-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-agents/)
+```bash
+gh issue create --repo buttercannfly/awesome-ai-agents \
+  --title "[Submit] Example AI Agent" \
+  --label "submission" \
+  --body '{
+  "name": "Example AI Agent",
+  "url": "https://github.com/example/example-ai-agent",
+  "description": "Autonomous agent framework or browser/coding agent that completes multi-step tasks.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "agents",
+    "autonomous",
+    "python"
+  ],
+  "github": "https://github.com/example/example-ai-agent",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "codex"
+}'
+```
+
+> Full protocol, single-file PR guide (`entries/<slug>.json`), and status codes: [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+
+<details>
+<summary>Automated CI Quality Checks & Fair-Listing Rules</summary>
+
+| Check | Rule |
+| --- | --- |
+| Live URL / Repo | Primary `https://` URL must respond cleanly (403/405/429 & MCP 406/OAuth-401 allowed with warning; 404/5xx rejected) |
+| Repository Health | GitHub repos must be public, non-archived, non-disabled, and non-fork (submit upstream) |
+| Active Maintenance | Pushed within last **180 days** |
+| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
+| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
+| Project Star Minimum | **None** — new open-source tools are welcome |
+| Account Anti-Spam | Account age ≥ **7 days** or ≥ **1 public repo** (no starring or follow required) |
+| Fair-Listing Limits | Max **2 entries/domain** and **3 entries/submitter** per repo (in-place updates allowed) |
+
+</details>
+
+---
+
+## 🏷️ Optional `Live-Verified` Badge (Featured Upgrade)
+
+Listed in this directory? Add this optional green badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR to join **⭐ Featured & Verified** at the top of this README and [https://buttercannfly.github.io/awesome/ai-agents/](https://buttercannfly.github.io/awesome/ai-agents/):
+
+[![Live-Verified in Awesome AI Agents](https://img.shields.io/badge/Live_Verified-Awesome_AI_Agents-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-agents/)
 
 ```markdown
-[![Listed in Awesome AI Agents](https://img.shields.io/badge/Listed_in-Awesome_AI_Agents-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-agents/)
+[![Live-Verified in Awesome AI Agents](https://img.shields.io/badge/Live_Verified-Awesome_AI_Agents-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-agents/)
 ```
 
 ---
 
 ## 🔗 Related Directories
 
-Independent companion indexes for adjacent categories (browse or star only if useful):
-
-| Repository | Focus | Index |
-| --- | --- | --- |
-| [awesome-mcp-servers](https://github.com/buttercannfly/awesome-mcp-servers) | MCP Servers, Clients, Gateways &amp; SDKs | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json) |
-| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json) |
-| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-tools/main/index.json) |
-| [awesome-ai-devtools](https://github.com/buttercannfly/awesome-ai-devtools) | CLI Coding Agents, Cross-IDE Skills, SDKs &amp; Local Infra | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json) |
+| Repository | Focus | Web UI | RSS |
+| --- | --- | --- | --- |
+| [awesome-mcp-servers](https://github.com/buttercannfly/awesome-mcp-servers) | MCP Servers, Clients, Gateways &amp; SDKs | [Browse](https://buttercannfly.github.io/awesome/mcp-servers/) | [RSS](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml) |
+| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [Browse](https://buttercannfly.github.io/awesome/ai-skills/) | [RSS](https://buttercannfly.github.io/awesome/ai-skills/feed.xml) |
+| [awesome-ai-tools](https://github.com/buttercannfly/awesome-ai-tools) | AI SaaS, Indie Apps, Media, Automation &amp; Growth Tools | [Browse](https://buttercannfly.github.io/awesome/ai-tools/) | [RSS](https://buttercannfly.github.io/awesome/ai-tools/feed.xml) |
+| [awesome-ai-devtools](https://github.com/buttercannfly/awesome-ai-devtools) | CLI Coding Agents, Cross-IDE Skills, SDKs &amp; Local Infra | [Browse](https://buttercannfly.github.io/awesome/ai-devtools/) | [RSS](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml) |
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **90** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **90** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_

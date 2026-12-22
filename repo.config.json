@@ -5,6 +5,31 @@
   "title": "Awesome AI Agents",
   "emoji": "🤖",
   "tagline": "AI-first curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "consumer_tagline": "Live-verified directory of autonomous AI agents, browser-use runtimes & multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI & RSS.",
+  "flagship": false,
+  "starter_picks": [
+    {
+      "slug": "browser-use",
+      "why": "De-facto open-source browser automation framework for AI agents"
+    },
+    {
+      "slug": "openhands",
+      "why": "Autonomous software engineering agent capable of full-repo tasks"
+    },
+    {
+      "slug": "agent-reach",
+      "why": "Connects agents to X, Reddit, web search & real-time internet context"
+    },
+    {
+      "slug": "learn-claude-code",
+      "why": "Minimal bash-first agent harness tutorial built from scratch"
+    },
+    {
+      "slug": "hermes-agent",
+      "why": "Self-improving persistent agent runtime that adapts across sessions"
+    }
+  ],
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "description": "AI-first curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
   "max_inactive_days": 180,

@@ -2,14 +2,42 @@
   "protocol": "ai-awesome/v1.2",
   "repo": "buttercannfly/awesome-ai-agents",
   "title": "Awesome AI Agents",
-  "tagline": "AI-first curated directory of autonomous AI agents, browser agents, multi-agent frameworks, and runtimes — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "tagline": "Live-verified directory of autonomous AI agents, browser-use runtimes & multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI & RSS.",
+  "consumer_tagline": "Live-verified directory of autonomous AI agents, browser-use runtimes & multi-agent frameworks — dead-link-free, weekly star velocity, searchable UI & RSS.",
+  "flagship": false,
+  "starter_picks": [
+    {
+      "slug": "browser-use",
+      "why": "De-facto open-source browser automation framework for AI agents"
+    },
+    {
+      "slug": "openhands",
+      "why": "Autonomous software engineering agent capable of full-repo tasks"
+    },
+    {
+      "slug": "agent-reach",
+      "why": "Connects agents to X, Reddit, web search & real-time internet context"
+    },
+    {
+      "slug": "learn-claude-code",
+      "why": "Minimal bash-first agent harness tutorial built from scratch"
+    },
+    {
+      "slug": "hermes-agent",
+      "why": "Self-improving persistent agent runtime that adapts across sessions"
+    }
+  ],
   "web_url": "https://buttercannfly.github.io/awesome/ai-agents/",
+  "feed_url": "https://buttercannfly.github.io/awesome/ai-agents/feed.xml",
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "admission_policy": {
     "automated_quality_checks": true,
     "live_url_check": true,
     "reject_archived_and_forks": true,
     "require_mcp_signal": false,
     "max_inactive_days": 180,
+    "max_entries_per_domain": 2,
+    "max_entries_per_author": 3,
     "min_project_stars": 0,
     "star_required": false,
     "account_anti_spam_check": "age_days >= 7 or public_repos >= 1",
