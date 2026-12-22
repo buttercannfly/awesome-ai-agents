@@ -9,6 +9,8 @@
   "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks",
   "max_inactive_days": 180,
   "require_mcp_signal": false,
+  "max_entries_per_domain": 2,
+  "max_entries_per_author": 3,
   "topics": [
     "awesome",
     "awesome-list",
