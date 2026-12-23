@@ -113,8 +113,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 91,
-  "updated_at": "2026-12-22",
+  "entry_count": 92,
+  "updated_at": "2026-12-23",
   "entries": [
     {
       "slug": "hermes-agent",
@@ -2011,6 +2011,28 @@
       "pushed_at": "2026-12-20",
       "stars": 1,
       "language": "Kotlin"
+    },
+    {
+      "slug": "autotouch-ai",
+      "name": "Autotouch AI",
+      "url": "https://www.autotouch.ai",
+      "description": "B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP.",
+      "category": "vertical-agents",
+      "tags": [
+        "sales",
+        "agents",
+        "b2b",
+        "mcp",
+        "outreach"
+      ],
+      "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+      "affiliation": true,
+      "submitted_by": "nicolonic",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-16",
+      "stars": 0,
+      "license": "MIT"
     },
     {
       "slug": "worldmoney-board",
