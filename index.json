@@ -113,7 +113,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 92,
+  "entry_count": 93,
   "updated_at": "2026-12-23",
   "entries": [
     {
@@ -1988,6 +1988,26 @@
       "added_at": "2026-12-21",
       "pushed_at": "2026-12-21",
       "stars": 6
+    },
+    {
+      "slug": "orikite",
+      "name": "Orikite",
+      "url": "https://github.com/2092372408-pixel/Orikite",
+      "description": "A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises.",
+      "category": "vertical-agents",
+      "tags": [
+        "education",
+        "tutoring",
+        "langgraph"
+      ],
+      "github": "https://github.com/2092372408-pixel/Orikite",
+      "submitted_by": "2092372408-pixel",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-23",
+      "pushed_at": "2026-12-23",
+      "stars": 4,
+      "language": "JavaScript"
     },
     {
       "slug": "lamsa-agent",

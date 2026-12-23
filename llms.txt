@@ -25,7 +25,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/submit.schema.json
-- Complete JSON Index (92 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
+- Complete JSON Index (93 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Top Active Entries (60 / 92)
+## Top Active Entries (60 / 93)
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) [★275k] (coding-agents): The agent that grows with you
 - [browser-use](https://github.com/browser-use/browser-use) [★124k] (browser-computer-use): Open-source framework that makes websites accessible to AI agents for reliable automated browser control.
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) [★123k] (coding-agents): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
@@ -96,4 +96,4 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - [presenton](https://github.com/presenton/presenton) [★12.4k] (other): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
 - [Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio) [★12.1k] (browser-computer-use): Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.
 
-_(Showing top 60 of 92 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_
+_(Showing top 60 of 93 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_
