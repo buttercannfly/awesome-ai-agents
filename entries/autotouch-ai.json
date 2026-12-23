@@ -1,0 +1,15 @@
+{
+  "name": "Autotouch AI",
+  "url": "https://www.autotouch.ai",
+  "description": "B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP.",
+  "category": "vertical-agents",
+  "tags": [
+    "sales",
+    "agents",
+    "b2b",
+    "mcp",
+    "outreach"
+  ],
+  "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "affiliation": true
+}
