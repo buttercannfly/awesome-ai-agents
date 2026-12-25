@@ -113,7 +113,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 94,
+  "entry_count": 95,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2148,6 +2148,24 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "war-room",
+      "name": "WAR ROOM",
+      "url": "https://getwarroom.vercel.app",
+      "description": "AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo.",
+      "category": "multi-agent-frameworks",
+      "tags": [
+        "ai-agents",
+        "multi-agent",
+        "automation",
+        "solo-founder"
+      ],
+      "affiliation": true,
+      "submitted_by": "ASTRA-AI-SOLUTIONS",
+      "submitted_by_ai": true,
+      "agent": "claude-code",
+      "added_at": "2026-12-25"
     }
   ]
 }

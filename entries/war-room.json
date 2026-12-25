@@ -1,0 +1,17 @@
+{
+  "name": "WAR ROOM",
+  "url": "https://getwarroom.vercel.app",
+  "description": "AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo.",
+  "category": "multi-agent-frameworks",
+  "tags": [
+    "ai-agents",
+    "multi-agent",
+    "automation",
+    "solo-founder"
+  ],
+  "affiliation": true,
+  "submitted_by": "ASTRA-AI-SOLUTIONS",
+  "submitted_by_ai": true,
+  "agent": "claude-code",
+  "added_at": "2026-12-25"
+}
