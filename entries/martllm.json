@@ -1,0 +1,17 @@
+{
+  "name": "MartLLM",
+  "url": "https://martllm.com",
+  "description": "Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance.",
+  "category": "other",
+  "tags": [
+    "api",
+    "mcp",
+    "image-generation",
+    "video-generation",
+    "pricing"
+  ],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex",
+  "added_at": "2026-12-25"
+}
