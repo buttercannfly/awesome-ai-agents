@@ -1,6 +1,6 @@
 # 🤖 Awesome AI Agents
 
-[![Entries](https://img.shields.io/badge/verified_entries-95-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-96-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-agents/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`95` active · `90` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`96` active · `91` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -31,18 +31,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-agents/feed.xml))
 
+- [Lille](https://github.com/Townsvilledh/free-agent) — Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. — `★1` · `Kotlin` · `AGPL-3.0` · `2026-12-25` · `#agents` `#autonomous` `#android`
 - [MartLLM](https://martllm.com/) — Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. — `2026-12-25` · `#api` `#mcp` `#image-generation`
 - [WAR ROOM](https://getwarroom.vercel.app/) — AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo. — `2026-12-25` · `#ai-agents` `#multi-agent` `#automation`
 - [Orikite](https://github.com/2092372408-pixel/Orikite) — A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises. — `★4` · `JavaScript` · `2026-12-23` · `#education` `#tutoring` `#langgraph`
 - [Autotouch AI](https://www.autotouch.ai/) — B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP. — `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `2026-12-23` · `#sales` `#agents` `#b2b`
 - [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `2026-12-22` · `#ai-agents` `#mcp` `#a2a`
-- [FirstSales](https://firstsales.io/) — AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. — `2026-12-22` · `#sales` `#ai-sdr` `#cold-email`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (11)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (6)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (8)](#vertical-domain-agents) · [Other AI Agents (6)](#other-ai-agents)
+[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (11)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (8)](#vertical-domain-agents) · [Other AI Agents (6)](#other-ai-agents)
 
 ---
 
@@ -142,6 +142,7 @@
 - [Tick Stock Panel](https://github.com/shy3130/tick-stock-panel) — TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 \| LLM能力驱使策略定制+个股分析+复盘 \| 自由接入第三方数据源与个性化扩展数据 \| 能力插件化可自由扩展开发 — `★9.1k` · `Python` · `MIT` · `#a-stock` `#ai-agent` `#aigc`
 - [ChatLab](https://github.com/ChatLab/ChatLab) — Local-first chat history analyzer with AI. \| 本地优先的 AI 聊天记录分析工具 — `★7.8k` · `TypeScript` · `AGPL-3.0` · `#ai-agent` `#chat-analyzer` `#chat-history`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Kotlin and Jetpack Compose AI phone assistant and coding workspace for Android 11+ with Arabic RTL/English UI, BYOK multi-model support, optional Accessibility and Shizuku automation without root, Plan/Build modes, and MCP connectors. — `★1` · `Kotlin` · `MIT` · `#android` `#ai-agent` `#mcp`
+- [Lille](https://github.com/Townsvilledh/free-agent) — Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. — `★1` · `Kotlin` · `AGPL-3.0` · `#agents` `#autonomous` `#android`
 
 ### Agent Memory, Sandboxes & Runtimes
 
@@ -241,4 +242,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **95** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **96** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
