@@ -113,7 +113,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 96,
+  "entry_count": 97,
   "updated_at": "2026-12-25",
   "entries": [
     {
@@ -2114,6 +2114,23 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "improvado-ai-agent",
+      "name": "Improvado AI Agent",
+      "url": "https://improvado.io/products/ai-agent",
+      "description": "Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports.",
+      "category": "vertical-agents",
+      "tags": [
+        "marketing",
+        "analytics",
+        "reporting"
+      ],
+      "affiliation": true,
+      "submitted_by": "kommaks-i",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "martllm",

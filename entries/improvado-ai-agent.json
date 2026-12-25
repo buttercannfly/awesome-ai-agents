@@ -3,8 +3,14 @@
   "url": "https://improvado.io/products/ai-agent",
   "description": "Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports.",
   "category": "vertical-agents",
-  "tags": ["marketing", "analytics", "reporting"],
+  "tags": [
+    "marketing",
+    "analytics",
+    "reporting"
+  ],
   "affiliation": true,
+  "submitted_by": "kommaks-i",
   "submitted_by_ai": true,
-  "agent": "codex"
+  "agent": "codex",
+  "added_at": "2026-12-25"
 }

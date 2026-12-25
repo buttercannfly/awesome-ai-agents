@@ -1,6 +1,6 @@
 # 🤖 Awesome AI Agents
 
-[![Entries](https://img.shields.io/badge/verified_entries-96-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-97-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-agents/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`96` active · `91` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`97` active · `91` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,17 +32,17 @@
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-agents/feed.xml))
 
 - [Lille](https://github.com/Townsvilledh/free-agent) — Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. — `★1` · `Kotlin` · `AGPL-3.0` · `2026-12-25` · `#agents` `#autonomous` `#android`
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) — Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports. — `2026-12-25` · `#marketing` `#analytics` `#reporting`
 - [MartLLM](https://martllm.com/) — Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. — `2026-12-25` · `#api` `#mcp` `#image-generation`
 - [WAR ROOM](https://getwarroom.vercel.app/) — AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo. — `2026-12-25` · `#ai-agents` `#multi-agent` `#automation`
 - [Orikite](https://github.com/2092372408-pixel/Orikite) — A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises. — `★4` · `JavaScript` · `2026-12-23` · `#education` `#tutoring` `#langgraph`
 - [Autotouch AI](https://www.autotouch.ai/) — B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP. — `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `2026-12-23` · `#sales` `#agents` `#b2b`
-- [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `2026-12-22` · `#ai-agents` `#mcp` `#a2a`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (11)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (8)](#vertical-domain-agents) · [Other AI Agents (6)](#other-ai-agents)
+[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (11)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (7)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (9)](#vertical-domain-agents) · [Other AI Agents (6)](#other-ai-agents)
 
 ---
 
@@ -160,6 +160,7 @@ _No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category"
 - [Orikite](https://github.com/2092372408-pixel/Orikite) — A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises. — `★4` · `JavaScript` · `#education` `#tutoring` `#langgraph`
 - [Autotouch AI](https://www.autotouch.ai/) — B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP. — `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `#sales` `#agents` `#b2b`
 - [FirstSales](https://firstsales.io/) — AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. — `#sales` `#ai-sdr` `#cold-email`
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) — Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports. — `#marketing` `#analytics` `#reporting`
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) — Free live crypto news wire for AI agents: stories ranked by market impact, with search, topic pages, a daily digest and a read-only MCP server, no API key. — `#crypto` `#news` `#mcp`
 - [PTALK Voice Hardware Agents](https://en.ptalkai.com/) — Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `#voice-agents` `#ai-hardware` `#multilingual`
 
@@ -242,4 +243,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **96** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **97** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_
