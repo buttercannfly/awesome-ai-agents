@@ -1,6 +1,6 @@
 # 🤖 Awesome AI Agents
 
-[![Entries](https://img.shields.io/badge/verified_entries-93-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-94-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-agents?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-agents)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-agents/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-agents/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-agents/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`93` active · `90` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`94` active · `90` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -31,18 +31,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-agents/feed.xml))
 
+- [MartLLM](https://martllm.com/) — Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. — `2026-12-25` · `#api` `#mcp` `#image-generation`
 - [Orikite](https://github.com/2092372408-pixel/Orikite) — A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises. — `★4` · `JavaScript` · `2026-12-23` · `#education` `#tutoring` `#langgraph`
 - [Autotouch AI](https://www.autotouch.ai/) — B2B outbound sales agent platform with AI Research Tables, 5-provider contact enrichment, multichannel sequences across email, LinkedIn and parallel dialer, unified inbox, and Connected Apps MCP. — `★0` · `MIT` · [GitHub](https://github.com/Autotouch-AI/autotouch-mcp) · `2026-12-23` · `#sales` `#agents` `#b2b`
 - [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `2026-12-22` · `#ai-agents` `#mcp` `#a2a`
 - [FirstSales](https://firstsales.io/) — AI sales development agent for cold email. Researches prospects, drafts personalised sequences and manages mailbox warm-up and health. Has a REST API, a CLI and MCP servers. — `2026-12-22` · `#sales` `#ai-sdr` `#cold-email`
 - [Mooncatcher Wire](https://www.mooncatcherwire.com/agents/) — Free live crypto news wire for AI agents: stories ranked by market impact, with search, topic pages, a daily digest and a read-only MCP server, no API key. — `2026-12-22` · `#crypto` `#news` `#mcp`
-- [PTALK Voice Hardware Agents](https://en.ptalkai.com/) — Vertical voice AI agent hardware platform and multilingual consumer smart devices across nine languages, powering cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator. — `2026-12-22` · `#voice-agents` `#ai-hardware` `#multilingual`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (10)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (6)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (8)](#vertical-domain-agents) · [Other AI Agents (5)](#other-ai-agents)
+[Coding & Software Engineering Agents (39)](#coding-software-engineering-agents) · [Browser & Computer-Use Agents (25)](#browser-computer-use-agents) · [Multi-Agent Frameworks & Orchestration (10)](#multi-agent-frameworks-orchestration) · [Personal Assistants & Local Agents (6)](#personal-assistants-local-agents) · [Agent Memory, Sandboxes & Runtimes (0)](#agent-memory-sandboxes-runtimes) · [Benchmarks, Evals & Observability (0)](#benchmarks-evals-observability) · [Vertical & Domain Agents (8)](#vertical-domain-agents) · [Other AI Agents (6)](#other-ai-agents)
 
 ---
 
@@ -168,6 +168,7 @@ _No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category"
 - [inkos](https://github.com/Narcooo/inkos) — Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content — `★11.8k` · `TypeScript` · `AGPL-3.0` · `#ai` `#ai-agent` `#ai-game`
 - [Get Jobs](https://github.com/loks666/get_jobs) — 【AI找工作助手】全平台自动投简历脚本：(boss、前程无忧、猎聘、智联招聘) — `★10.3k` · `JavaScript` · `#ai` `#ai-agent` `#ai-agents`
 - [Android Ad Cleaner](https://github.com/rddmwmddr/android-ad-cleaner) — 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 — `★9.9k` · `Python` · `MIT` · `#adb` `#ai-agent` `#android`
+- [MartLLM](https://martllm.com/) — Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. — `#api` `#mcp` `#image-generation`
 
 ---
 
@@ -239,4 +240,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **93** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **94** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_

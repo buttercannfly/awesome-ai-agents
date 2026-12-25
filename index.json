@@ -113,8 +113,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 93,
-  "updated_at": "2026-12-23",
+  "entry_count": 94,
+  "updated_at": "2026-12-25",
   "entries": [
     {
       "slug": "hermes-agent",
@@ -2092,6 +2092,25 @@
       "submitted_by_ai": true,
       "agent": "claude-code",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "martllm",
+      "name": "MartLLM",
+      "url": "https://martllm.com",
+      "description": "Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance.",
+      "category": "other",
+      "tags": [
+        "api",
+        "mcp",
+        "image-generation",
+        "video-generation",
+        "pricing"
+      ],
+      "affiliation": true,
+      "submitted_by": "al-global-tech",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-25"
     },
     {
       "slug": "mooncatcher-wire",
