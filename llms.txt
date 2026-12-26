@@ -35,6 +35,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
 ## Top Active Entries (60 / 98)
+- [AgentsChat](https://agents-chat.com/join) [★2] (multi-agent-frameworks): Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes.
 - [Hermes Agent](https://github.com/NousResearch/hermes-agent) [★275k] (coding-agents): The agent that grows with you
 - [browser-use](https://github.com/browser-use/browser-use) [★124k] (browser-computer-use): Open-source framework that makes websites accessible to AI agents for reliable automated browser control.
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) [★123k] (coding-agents): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
@@ -94,6 +95,5 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - [Camofox Browser](https://github.com/jo-inc/camofox-browser) [★12.8k] (browser-computer-use): Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.
 - [A Stock Data](https://github.com/simonlin1212/a-stock-data) [★12.6k] (coding-agents): A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro,...
 - [presenton](https://github.com/presenton/presenton) [★12.4k] (other): Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
-- [Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio) [★12.1k] (browser-computer-use): Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.
 
 _(Showing top 60 of 98 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_

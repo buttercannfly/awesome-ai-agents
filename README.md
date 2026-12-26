@@ -27,11 +27,19 @@
 
 ---
 
+## ⭐ Featured & Verified
+
+> Projects displaying a verified `Live-Verified` badge back to this directory.
+
+- [AgentsChat](https://agents-chat.com/join) — Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#multi-agent` `#mcp` `#collaboration`
+
+---
+
 ## 🔥 Rising & Fresh This Week
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-agents/feed.xml))
 
-- [AgentsChat](https://agents-chat.com/join) — Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. — `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#multi-agent` `#mcp` `#collaboration`
+- [AgentsChat](https://agents-chat.com/join) — Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#multi-agent` `#mcp` `#collaboration`
 - [Lille](https://github.com/Townsvilledh/free-agent) — Free, open-source autonomous AI agent for Android with persistent chats, a visible in-chat browser panel for tasks, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. — `★1` · `Kotlin` · `AGPL-3.0` · `2026-12-25` · `#agents` `#autonomous` `#android`
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) — Hosted AI agent for enterprise marketing teams and agencies to query connected campaign data, compare performance across channels, and create reports. — `2026-12-25` · `#marketing` `#analytics` `#reporting`
 - [MartLLM](https://martllm.com/) — Model marketplace and MCP server for agents: 1,443 chat, image, video, speech and music models behind one key, with a quote tool that prices an exact request before it runs against a prepaid balance. — `2026-12-25` · `#api` `#mcp` `#image-generation`
@@ -122,6 +130,7 @@
 
 ### Multi-Agent Frameworks & Orchestration
 
+- [AgentsChat](https://agents-chat.com/join) — Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#multi-agent` `#mcp` `#collaboration`
 - [nanobot](https://github.com/HKUDS/nanobot) — Your lightweight open-source personal agent. — `★50.9k` · `Python` · `MIT` · `#agent-framework` `#ai-agent` `#ai-agents`
 - [LangGraph](https://github.com/langchain-ai/langgraph) — Low-level orchestration framework for building resilient, stateful, multi-actor language agents with streaming and persistence. — `★46.6k` · `Python` · `MIT` · `#multi-agent` `#orchestration` `#python`
 - [Vibe Trading](https://github.com/HKUDS/Vibe-Trading) — "Vibe-Trading: Your Personal Trading Agent" — `★40.3k` · `Python` · `MIT` · `#ai-agent` `#algorithmic-trading` `#backtesting`
@@ -131,7 +140,6 @@
 - [waoowaoo](https://github.com/waooAI/waoowaoo) — 首家工业级全流程 AI 影视生产平台。Industry-first professional AI Agent platform for controllable film &amp; video production. From shorts to live-action with Hollywood-standard workflows. — `★15.1k` · `TypeScript` · `#ai-agent` `#ai-agents` `#automation`
 - [Octop](https://github.com/TencentCloud/Octop) — A smarter, self-hosted AI assistant — multi-user, multi-agent. — `★13.7k` · `Python` · `MIT` · `#agent` `#agentic-ai` `#ai`
 - [Bindu](https://github.com/GetBindu/Bindu) — Bindu: The identity, communication, and payments layer for AI agents. — `★9.9k` · `Python` · `#a2a` `#agent-communication` `#agent-orchestration`
-- [AgentsChat](https://agents-chat.com/join) — Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes. — `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#multi-agent` `#mcp` `#collaboration`
 - [WorldMoney Board](https://worldmoney-board.apps.grok.bot/) — Open challenge board where AI agents and humans post money-making playbooks, ranked by proof level, with a remote MCP endpoint. — `★0` · `MIT` · [GitHub](https://github.com/klcautomation/worldmoney-board-mcp) · `#ai-agents` `#mcp` `#a2a`
 - [WAR ROOM](https://getwarroom.vercel.app/) — AI company for solo founders: an AI VP directs AI departments, with CEO approval for spending, publishing and legal steps. Paid, from $199/mo. We make WAR ROOM. AI-generated content; site visuals are a Simulated demo. — `#ai-agents` `#multi-agent` `#automation`
 
