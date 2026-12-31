@@ -1,0 +1,14 @@
+{
+  "name": "ChronoVM",
+  "url": "https://github.com/apenugon/chronovm",
+  "description": "Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms with live RAM+disk Merkle forks, 50 ms 3-way merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP.",
+  "category": "memory-sandboxes",
+  "tags": [
+    "sandbox",
+    "microvm",
+    "kvm",
+    "ai-agents",
+    "mcp"
+  ],
+  "affiliation": true
+}
