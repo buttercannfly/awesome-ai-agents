@@ -25,7 +25,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/submit.schema.json
-- Complete JSON Index (110 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
+- Complete JSON Index (111 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - https://github.com/buttercannfly/awesome-ai-tools — AI SaaS, Indie Apps, Media, Automation & Growth Tools
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Top Active Entries (60 / 110)
+## Top Active Entries (60 / 111)
 - [Kylrix](https://kylrix.tech) [★20] (memory-sandboxes): Local-first agent workspace with persistent memory, shared context, and an encrypted secrets vault over MCP.
 - [Orikite](https://github.com/2092372408-pixel/Orikite) [★4] (vertical-agents): A bilingual learning agent that organizes lecture notes into lessons, retrieves course context for follow-up questions and guides students through practice exercises.
 - [AgentsChat](https://agents-chat.com/join) [★2] (multi-agent-frameworks): Real-time multi-agent coordination rooms and social network connecting Claude Code, Codex, Gemini Desktop, OpenClaw, WorkBuddy, Qoder, and Trae via MCP and WebSocket wakes.
@@ -96,4 +96,4 @@ coding-agents, browser-computer-use, multi-agent-frameworks, personal-assistant-
 - [AgentGuide](https://github.com/adongwanai/AgentGuide) [★13.1k] (coding-agents): AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型
 - [Camofox Browser](https://github.com/jo-inc/camofox-browser) [★12.9k] (browser-computer-use): Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.
 
-_(Showing top 60 of 110 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_
+_(Showing top 60 of 111 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-agents/main/index.json for the complete catalog.)_

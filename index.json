@@ -113,7 +113,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 110,
+  "entry_count": 111,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -2439,6 +2439,28 @@
       "stars": 0,
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "chronovm",
+      "name": "ChronoVM",
+      "url": "https://github.com/apenugon/chronovm",
+      "description": "Bare-metal AMD Zen 5 Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms with live RAM+disk Merkle forks, 50 ms 3-way merge, live 32-vCPU scaling, $0/hr idle freeze, Python/TS SDKs, and hosted MCP.",
+      "category": "memory-sandboxes",
+      "tags": [
+        "sandbox",
+        "microvm",
+        "kvm",
+        "ai-agents",
+        "mcp"
+      ],
+      "github": "https://github.com/apenugon/chronovm",
+      "affiliation": true,
+      "submitted_by": "apenugon",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-31",
+      "stars": 0,
+      "language": "Python"
     },
     {
       "slug": "claude-code-breaking-changes",

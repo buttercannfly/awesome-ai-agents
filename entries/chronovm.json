@@ -10,5 +10,12 @@
     "ai-agents",
     "mcp"
   ],
-  "affiliation": true
+  "github": "https://github.com/apenugon/chronovm",
+  "affiliation": true,
+  "submitted_by": "apenugon",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-31",
+  "pushed_at": "2026-12-31",
+  "stars": 0,
+  "language": "Python"
 }
